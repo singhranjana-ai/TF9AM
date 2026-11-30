@@ -1,0 +1,7 @@
+# Terraform downloaded plugins
+**/.terraform/*
+
+# Terraform state files - NEVER PUSH
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
